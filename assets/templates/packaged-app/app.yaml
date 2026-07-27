@@ -1,0 +1,10 @@
+id: maixcam2_demo
+name: MaixCAM2 Demo
+name[zh]: MaixCAM2 示例
+version: 1.0.0
+author: User
+desc: Production-ready MaixCAM2 application
+desc[zh]: 可退出、可诊断的 MaixCAM2 应用
+include:
+  - app.yaml
+  - main.py
